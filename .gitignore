@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Drafts locales no publicados
+_drafts/
